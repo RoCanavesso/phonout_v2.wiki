@@ -23,7 +23,7 @@
 # Modelo To Be
 
 ## Bloqueio de Aplicativos
-![image](https://github.com/user-attachments/assets/971f7f49-d06f-472f-b1eb-7b2017d4b63a)
+![image](https://github.com/user-attachments/assets/15982e9b-c0a2-418e-b724-3d04790b73bb)
 
 ## Limitador de Aplicativos
 ![image](https://github.com/user-attachments/assets/4fb2c5b2-eb1d-472a-821c-98701494ed47)
