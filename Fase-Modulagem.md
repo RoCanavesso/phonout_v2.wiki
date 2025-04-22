@@ -23,7 +23,7 @@
 # Modelo To Be
 
 ## Bloqueio de Aplicativos
-![image](https://github.com/user-attachments/assets/15982e9b-c0a2-418e-b724-3d04790b73bb)
+![image](https://github.com/user-attachments/assets/cd26b607-f3ee-41c8-bb35-2501d52e8f55)
 
 ## Limitador de Aplicativos
 ![image](https://github.com/user-attachments/assets/4fb2c5b2-eb1d-472a-821c-98701494ed47)
@@ -42,5 +42,5 @@
 
 
 # Diagrama de Casos de Uso
+![DiagramaUC (1) drawio](https://github.com/user-attachments/assets/4d9ad127-e947-4fc5-8a6d-c62e95b792e8)
 
-![casosdeuso drawio (2)](https://github.com/user-attachments/assets/7886f4cd-7808-42b7-91c8-2e058475aa07)
