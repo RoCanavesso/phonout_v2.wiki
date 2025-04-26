@@ -42,5 +42,5 @@
 
 
 # Diagrama de Casos de Uso
-![DiagramaUC (1) drawio](https://github.com/user-attachments/assets/4d9ad127-e947-4fc5-8a6d-c62e95b792e8)
+![DiagramaUC (1) (1)](https://github.com/user-attachments/assets/1dd23038-7e8b-4bd0-b323-1201e29cb873)
 
