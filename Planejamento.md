@@ -3,11 +3,11 @@
 
 | Prioridade   | ID   | História de Usuário                         | Critérios de Aceitação                          |
 |-------------|------|---------------------------------------------|------------------------------------------------|
-| Muito Alta  | HV05 | Controle parental via senha                 | Pais limitam apps do celular do filho          |
 | Alta        | HV01 | Bloquear aplicativos                        | Usuário identificado, necessidade de bloqueio  |
 | Alta        | HV02 | Limitar tempo de uso                        | Usuário identificado, necessidade de limitar tempo |
 | Média       | HV03 | Visualizar relatórios de uso                | Usuário cria dados para o relatório            |
 | Média       | HV04 | Receber notificações de alerta              | Usuário excede limite de uso                   |
+| Alta  | HV05 | Controle parental via senha                 | Pais limitam apps do celular do filho          |
 | Baixa       | HV06 | Modo de emergência para liberar apps        | Usuário bloqueado aperta botão de emergência   |
 
 
@@ -15,13 +15,27 @@
 
 | Caso de Uso| Tipos de Interação | Regras de Negócio | Entidades Manipuladas | Manipulação de Dados | PNAs |
 |------------|--------------------|-------------------|-----------------------|----------------------|------------|
-| **Bloqueio de Aplicativos**  | Simples (API) + Complexa (GUI) | RN01  | Aplicativos   | Atualizar (U) | 9 |
-| **Definição de Tempo de Uso**| Simples (API) + Complexa (GUI) | RN02  | Aplicativos, Configurações | Criar (C), Atualizar (U) | 10 |
-| **Geração de Relatórios**    | Simples (API) + Complexa (GUI) | RN03  | Aplicativos, Dados de Uso | Ler (R) | 8 |
-| **Envio de Alertas**         | Simples (API) + Complexa (GUI) | RN04  | Notificações, Configurações | Criar (C), Ler (R) | 9 |
-| **Modo de Emergência**       | Simples (API) + Complexa (GUI) | RN05  | Aplicativos | Atualizar (U)  | 9 |
-| **Controle Parental**        | Simples (API) + Complexa (GUI) | RN06  | Usuários, Aplicativos | Criar (C), Atualizar (U) | 10 |
-||||||Total PNAs: 55 |
+| **Processar bloqueio de aplicativos**  | Simples (API) | RN01  | 2 | Simples (R & D) | 5 |
+| **Selecionar Aplicativos**  | Complexa (GUI) | RN01 & RN02  | 1 | Simples (R) | 7 |
+| **Emitir notificacao de bloqueio/limitacao**  | Simples (API) | RN01 & RN02  | 1   | Simples (R) | 5 |
+| **Configurar tempo de Bloqueio**  | Complexa (GUI) | RN01 | 1 | Simples (R) | 6 |
+| **Configurar limite diario de uso**  | Complexa (GUI) | RN02  | 1 | Simples (R) | 6 |
+| **Verificar se existe Admin**  | Simples (API) | RN01, RN02 & RN06  | 1 | Simples (R) | 6 |
+| **Solicitar senha do Admin**  | Simples (API) | RN06  | 1 | Simples (R) | 4 |
+| **Selecionar Aplicativos**  | Simples (API) | RN01 & RN02  | 1   | Simples (R) | 4 |
+| **Notificar senha incorreta**  | Simples (API) | RN06  | 1   | Simples (R) | 4 |
+| **Ativar modo de Controle Parental**  | Simples (API) | RN06  | 1   | Simples (R) | 4 |
+| **Registrar Admin**  | Simples (API) | RN06  | 1   | Media (C) | 5 |
+| **Criar senha de Admin**  | Complexa (GUI) | RN06  | 1 | Simples (R) | 4 |
+| **Registrar senha de Admin**  | Simples (API) | RN06  | 1 | Media (C) | 5 |
+| **Acessar abas de Relatorio de Uso**  | Complexa (GUI) | RN03  | 1 | Complexa (U) | 8 |
+| **Gerar graficos de Dados de Uso**  | Simples (API) | RN03 | 2 | Media (C) | 6 |
+| **Verifica dados de Uso do Usuario**  | Simples (API) | RN03 | 2 | Simples (R) | 5 |
+| **Ativar modo de emregencia**  | Simples (API) | RN05 | 1 | Simples (R) | 4 |
+| **Ativar botao de emergencia**  | Complexo (API) | RN05 | 1 | Simples (R) | 6 |
+| **Desbloquear todos os app bloqueados/limitados**  | Simples (API) | RN05 | 1 | Simples (R) | 4 |
+
+|Total PNAs: 94 |
 
 # Estimativa Baseada em PUC
 
