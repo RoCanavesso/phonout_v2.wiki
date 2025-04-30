@@ -15,43 +15,45 @@
 
 | Caso de Uso| Tipos de Interação | Regras de Negócio | Entidades Manipuladas | Manipulação de Dados | PNAs |
 |------------|--------------------|-------------------|-----------------------|----------------------|------------|
-| **Processar bloqueio de aplicativos**  | Simples (API) | RN01  | 2 | Simples (R & D) | 5 |
-| **Selecionar Aplicativos**  | Complexa (GUI) | RN01 & RN02  | 1 | Simples (R) | 7 |
-| **Emitir notificacao de bloqueio/limitacao**  | Simples (API) | RN01 & RN02  | 1   | Simples (R) | 5 |
-| **Configurar tempo de Bloqueio**  | Complexa (GUI) | RN01 | 1 | Simples (R) | 6 |
-| **Configurar limite diario de uso**  | Complexa (GUI) | RN02  | 1 | Simples (R) | 6 |
-| **Verificar se existe Admin**  | Simples (API) | RN01, RN02 & RN06  | 1 | Simples (R) | 6 |
-| **Solicitar senha do Admin**  | Simples (API) | RN06  | 1 | Simples (R) | 4 |
-| **Selecionar Aplicativos**  | Simples (API) | RN01 & RN02  | 1   | Simples (R) | 4 |
-| **Notificar senha incorreta**  | Simples (API) | RN06  | 1   | Simples (R) | 4 |
-| **Ativar modo de Controle Parental**  | Simples (API) | RN06  | 1   | Simples (R) | 4 |
-| **Registrar Admin**  | Simples (API) | RN06  | 1   | Media (C) | 5 |
-| **Criar senha de Admin**  | Complexa (GUI) | RN06  | 1 | Simples (R) | 4 |
-| **Registrar senha de Admin**  | Simples (API) | RN06  | 1 | Media (C) | 5 |
-| **Acessar abas de Relatorio de Uso**  | Complexa (GUI) | RN03  | 1 | Complexa (U) | 8 |
-| **Gerar graficos de Dados de Uso**  | Simples (API) | RN03 | 2 | Media (C) | 6 |
-| **Verifica dados de Uso do Usuario**  | Simples (API) | RN03 | 2 | Simples (R) | 5 |
-| **Ativar modo de emregencia**  | Simples (API) | RN05 | 1 | Simples (R) | 4 |
-| **Ativar botao de emergencia**  | Complexo (API) | RN05 | 1 | Simples (R) | 6 |
-| **Desbloquear todos os app bloqueados/limitados**  | Simples (API) | RN05 | 1 | Simples (R) | 4 |
+| **Bloquear Aplicativos**  | Complexa (GUI) | RN01  | 1 | Media (C) | 7 |
+| **Limitar Aplicativos**  | Complexa (GUI) | RN02  | 1 | Media (C) | 7 |
+| **Visualizar Relatorios de Uso**  | Complexa (GUI) | RN03  | 1 | Media (C) | 7 |
+| **Registrar Admin**  | Complexa (GUI) | RN06 | 1 | Media (C) | 7 |
+| **Ativar modo de emergencia**  | Complexa (GUI) | RN05  | 1 | Simples (R) | 6 |
+| **Ativar modo de Controle Parental**  | Complexa (GUI) | RN06  | 1 | Simples (R) | 6 |
 
-|Total PNAs: 94 |
+|Total PNAs: 40 |
 
 # Estimativa Baseada em PUC
 
 PUC = (PA x DA) / 36  
-PUC = (55 * 18) / 36  
-PUC = 27.5  
+PUC = (40 * 18) / 36  
+PUC = 20  
 
 # Estimativas de esforço, prazo e custo
 
-| Total PUC| Horas/PUC | Equipe | Jornada | Valor/Hora | Tempo Total | Prazo Estimado | Custo Total |
-|----------|-----------|--------|---------|------------|-------------|----------------|-------------|
-| 27.5 | 20 horas | 4 pessoas | 8 horas por dia | R$70,00 | 660 horas | 21 dias | R$55.440,00 |
+| Total PUC| Horas/PUC | Equipe | Jornada | Valor/Hora | Tempo Total | Prazo Estimado | Custo Total | Valor p/ cada membro |
+|----------|-----------|--------|---------|------------|-------------|----------------|-------------|----------------------|
+| 20 | 20 horas | 4 pessoas | 8 horas por dia | R$70,00 | 400 horas | 16 dias | R$35.840,00 | R$8.960,00 |
 
 # Pontos por casos de uso
 ![image](https://github.com/user-attachments/assets/91944514-56c0-4b2e-b208-d61124481bd6)
 ![image](https://github.com/user-attachments/assets/fbd7ca9a-3080-4310-8f36-9d2fe348c77d)
+
+| Caso de Uso| Tipos de Interação | Valor |
+|------------|--------------------|-------------------|
+| **Bloquear Aplicativos**  | Complexa (GUI) | 3 |
+| **Limitar Aplicativos**  | Complexa (GUI) | 3 |
+| **Visualizar Relatorios de Uso**  | Complexa (GUI) | 3 |
+| **Registrar Admin**  | Complexa (GUI) | 3 |
+| **Ativar modo de emergencia**  | Complexa (GUI) | 3 |
+| **Ativar modo de Controle Parental**  | Complexa (GUI) | 3 |
+
+
+| Ator | Tipos de Interação | Valor |
+|------------|--------------------|-------------------|
+| **Usuario**  | Complexa (GUI) | 3 |
+Total de pontos de atore|       | 3 |
 
 Calcular os Pontos de Caso de Uso Não Ajustados:
 
