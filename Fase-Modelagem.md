@@ -25,6 +25,33 @@
 ## Bloqueio de Aplicativos
 ![image](https://github.com/user-attachments/assets/cd26b607-f3ee-41c8-bb35-2501d52e8f55)
 
+### Detalhamento das tarefas do processo de Bloqueio de Aplicativos
+| Nome: | Selecionar o botão de bloquear aplicativos |
+| ------------- | ------------- |
+| Dados de entrada: |  |
+| Detalhamento: | O usuário clica no botão de bloquear aplicativos afim de bloquear o uso de um aplicativo escolhido |
+| Dados de saída: |  |
+
+| Nome: | Identificar aplicativos que podem ser bloqueados |
+| ------------- | ------------- |
+| Dados de entrada: |  |
+| Detalhamento: | O Phonout lista todos os aplicativos que ele identificar no celular que são possíveis para bloqueio |
+| Dados de saída: | Lista de aplicativos identificados |
+
+| Nome: | Selecionar o aplicativo a ser bloqueado |
+| ------------- | ------------- |
+| Dados de entrada: | Lista de aplicativos identificados |
+| Detalhamento: | O usuário seleciona da lista de aplicativos identificados, aqueles que deseja bloquear seu uso |
+| Dados de saída: | Lista de aplicativos escolhidos para serem bloqueados |
+
+| Nome: | Definir o tempo de bloqueio do aplicativo |
+| ------------- | ------------- |
+| Dados de entrada: |  |
+| Detalhamento: |  FAZERRRRR |
+| Dados de saída: | Lista de aplicativos escolhidos para serem bloqueados |
+
+
+
 ## Limitador de Aplicativos
 ![image](https://github.com/user-attachments/assets/b06cc951-aa85-4ef7-9423-7cf72f254ffd)
 
