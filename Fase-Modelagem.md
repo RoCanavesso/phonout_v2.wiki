@@ -26,10 +26,10 @@
 ![image](https://github.com/user-attachments/assets/cd26b607-f3ee-41c8-bb35-2501d52e8f55)
 
 ## Limitador de Aplicativos
-![image](https://github.com/user-attachments/assets/4fb2c5b2-eb1d-472a-821c-98701494ed47)
+![image](https://github.com/user-attachments/assets/b06cc951-aa85-4ef7-9423-7cf72f254ffd)
 
 ## Relatórios de Uso
-![image](https://github.com/user-attachments/assets/5435a35c-1d7a-47e9-854c-8527d360e160)
+![image](https://github.com/user-attachments/assets/0ec6ba3b-5859-4788-b19d-3cc6f0fd76ba)
 
 ## Alertas e Notificações
 ![image](https://github.com/user-attachments/assets/f5143d78-9976-4f32-9fda-a42efb2921b1)
