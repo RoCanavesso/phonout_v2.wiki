@@ -29,7 +29,7 @@
 ![image](https://github.com/user-attachments/assets/b06cc951-aa85-4ef7-9423-7cf72f254ffd)
 
 ## Relatórios de Uso
-![image](https://github.com/user-attachments/assets/0ec6ba3b-5859-4788-b19d-3cc6f0fd76ba)
+![image](https://github.com/user-attachments/assets/fcc5940d-87da-40eb-b6eb-97178ed47c88)
 
 ## Alertas e Notificações
 ![image](https://github.com/user-attachments/assets/f5143d78-9976-4f32-9fda-a42efb2921b1)
