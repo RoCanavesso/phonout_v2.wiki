@@ -41,9 +41,6 @@
 ![image](https://github.com/user-attachments/assets/4ec45377-55ef-49d1-9f72-d184e03c2a00)
 
 
-# Diagrama de Casos de Uso
-![DiagramaUC (1) (1)](https://github.com/user-attachments/assets/1dd23038-7e8b-4bd0-b323-1201e29cb873)
-
 # Diagrama de Casos de Uso v2
 ![DiagramaUC_v3](https://github.com/user-attachments/assets/8d744917-a534-47be-ae47-5878e70ff81a)
 
