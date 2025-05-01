@@ -1,8 +1,8 @@
 # Modelo As Is
 
 ## Minimalist Phone
+![image](https://github.com/user-attachments/assets/35807881-e596-493a-ab2a-f0d985ba1046)
 
-![modelo AS IS drawio](https://github.com/user-attachments/assets/5bf4bb8b-5355-49b5-8370-5806529487f9)
 ### Problemas:
 * Necessário pagar mensalidade;
 * Não há recursos de controle parental;
@@ -10,8 +10,7 @@
 
 
 ## Light Phone
-
-![image](https://github.com/user-attachments/assets/92b71a67-b746-4f33-aa96-684043487618)
+![image](https://github.com/user-attachments/assets/1ce0e241-82a9-4602-b2ab-406aa8a94965)
 
 ### Problemas:
 * Necessário adquirir o celular;
