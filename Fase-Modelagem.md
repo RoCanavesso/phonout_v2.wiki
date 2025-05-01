@@ -10,7 +10,7 @@
 
 
 ## Light Phone
-![image](https://github.com/user-attachments/assets/1ce0e241-82a9-4602-b2ab-406aa8a94965)
+![image](https://github.com/user-attachments/assets/fd24fbed-b724-45fb-a467-5e649a9d4082)
 
 ### Problemas:
 * Necessário adquirir o celular;
