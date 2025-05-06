@@ -3,12 +3,12 @@
 | Operações candidatas  | Modelo TO BE | Casos de uso |
 | ------------- | ------------- | ------------- |
 | Mostrar tela de bloqueio de apps | Selecionar botão de bloquear aplicativos  | Bloquear aplicativo(s)  |
-| Listar apps disponíveis do celular  | Identificar aplicativos que podem ser bloqueados  | Bloquear aplicativo(s)  |
+| Listar apps disponíveis para bloqueio  | Identificar aplicativos que podem ser bloqueados  | Bloquear aplicativo(s)  |
 | Salvar escolha dos apps selecionados  | Selecionar o aplicativo a ser bloqueado   | Bloquear aplicativo(s)  |
 | Salvar o tempo de bloqueio  | Definir o tempo de bloqueio do aplicativo  | Bloquear aplicativo(s)  |
 | Bloquear o app  | Bloquear o aplicativo selecionado  | Bloquear aplicativo(s)  |
 | Mostrar tela de limitação de apps  | Selecionar botão de limitar aplicativos  | Limitar aplicativo(s)  |
-| Listar apps disponíveis do celular  | Identificar aplicativos que podem ser limitados  | Limitar aplicativo(s)  |
+| Listar apps disponíveis para limitação  | Identificar aplicativos que podem ser limitados  | Limitar aplicativo(s)  |
 | Salvar escolha dos apps selecionados  | Selecionar o aplicativo a ser limitados  | Limitar aplicativo(s)  |
 | Salvar tempo de uso diário do app  | Definir um tempo de uso diário do aplicativo  | Limitar aplicativo(s)  |
 | Limitar o app  | Limitar o aplicativo selecionado  | Limitar aplicativo(s)  |
